@@ -30,4 +30,4 @@ Local Motion 12.23.24 (vendor/motion.js, MIT licence included) adds short hero a
 
 ## WhatsApp enquiries and social links
 
-The quote form opens a prefilled WhatsApp chat with MaxTT at +234 912 239 5636. Customers review and tap Send in WhatsApp; there is no automatic submission or backend. In index.html, the floating social panel contains the WhatsApp wa.me link used by the form. Set the Instagram and TikTok links to the official profiles and update their preview captions once confirmed. The current mock links open the platform homepages.
+The quote form opens a prefilled WhatsApp chat with MaxTT at +234 705 990 6631. Customers review and tap Send in WhatsApp; there is no automatic submission or backend. In index.html, the floating social panel contains the WhatsApp wa.me link used by the form. Set the Instagram and TikTok links to the official profiles and update their preview captions once confirmed. The current mock links open the platform homepages.

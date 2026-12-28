@@ -1,33 +1,27 @@
-# MaxTT Glass Website — reconstructed edition
+# MaxTT website
 
-The missing `glass.css` and `glass.js` have been rebuilt from the surviving HTML page. This is a reconstruction, not recovery of the unavailable original files. The saved page content and its built-in planner, product filters, FAQs and enquiry form remain in place.
+Solar energy, inverter and lithium battery solutions, presented as a connected energy journey: capture sunlight, convert, store and power the home.
 
-## Preview
+## Preview and edit
 
-Extract the complete ZIP, keeping all files together, then open `index.html` in a browser. No installation or build step is required. The fonts and stock solar photograph are external resources and require an internet connection; system font and green background fallbacks remain available offline.
+This is a buildless HTML, CSS and JavaScript website. Open index.html with all assets present, or use a local static server. No package installation is required.
 
-## Edit
+- index.html: content, catalogue, energy planner and enquiry form.
+- base.css, glass.css, story.css: layout, branding and responsive styles.
+- glass.js: navigation, silent video, WhatsApp enquiries and draggable social sun.
+- story.js: desktop scroll transitions; ordinary stacked scrolling through 900px, on short screens and for reduced-motion preferences.
+- assets/: the supplied logo/video, MaxTT product photos and labelled conceptual home/solar visuals.
 
-- `index.html`: page copy, inline base styles, enquiry fields, planning assumptions and inline interaction code.
-- `glass.css`: rebuilt glass surfaces, teal/green styling, responsive layout and navigation styling.
-- `glass.js`: mobile navigation, keyboard dismissal, skip link and input length limits. It handles the WhatsApp enquiry and floating social menu; the planner and filters use the inline script.
+## Hosting this existing project
 
-The energy planner is an illustrative estimate, not a final design or quotation. The enquiry form opens a WhatsApp draft for the customer to send. The website has no AI or live lead backend connected. The hero uses the stock solar photograph referenced in the saved page, not the video from the separate older project.
+The existing GitHub repository is https://github.com/Gboye875/maxtt and the production branch is main. Keep the existing Vercel project connected to this repository and branch. Use the repository root, Framework Preset Other, no build command and the default static output. No environment variables or SPA rewrites are required. A push to main starts deployment when the provider's Git integration is enabled. Netlify can host the same root as a static site.
 
-## Before launch
+## Contact and content
 
-Confirm all existing business claims, including service areas and country references. Add verified company contacts and reviewed privacy/terms, configure and test real enquiry delivery, and confirm image permissions. Test on real mobile and desktop devices. This reconstruction has not been publicly deployed.
+WhatsApp enquiries open a prefilled draft to +234 705 990 6631. Customers review it and tap Send in WhatsApp; no message is sent automatically. Enquiry download is unavailable. Instagram opens https://www.instagram.com/maxtt.ind.energy/. TikTok remains a labelled platform-homepage placeholder until a profile is supplied.
 
-For static hosting, upload `index.html`, `glass.css` and `glass.js` together to the site's public root. No build command is needed. The original inline scripts are required for the planner and filters.
+The planner is indicative and is not a final system design or quotation. The Lekki-style duplex is an illustration using the supplied MaxTT installation arrangement, not a photograph of the customer's property. No product prices, capacity claims, certifications or testimonials have been added. Keep contact details and any legal copy accurate before future changes.
 
-## Latest hero update
+## Validation
 
-The hero now uses assets/hero-background.mp4 (the supplied Create-a-fresh-corrected-photorealistic.mp4) as a full-width background. The existing text is overlaid on a translucent glass panel. Background playback is muted with volume held at zero; the file itself is unmodified. A pause/play button is available. Reduced-motion preferences start the video paused, and playback suspends while the browser tab is hidden. This supersedes the earlier stock-photo hero description above. Extract the full ZIP to keep the local video path intact.
-
-## Simple motion system
-
-Local Motion 12.23.24 (vendor/motion.js, MIT licence included) adds short hero and section/card entrances. CSS handles 3px card lifts, button/arrow feedback and the mobile menu entrance. motions.js also eases the planner result over 220ms and FAQ open/close over 220ms. Entrances run once as content enters view, with a small card stagger; filter results animate after each selection. Reduced-motion preferences disable these effects. Content stays visible if the library or script fails. No 3D effects, continuous decorative animations or layout changes were added. Restart preview.cjs to serve the new local script files.
-
-## WhatsApp enquiries and social links
-
-The quote form opens a prefilled WhatsApp chat with MaxTT at +234 705 990 6631. Customers review and tap Send in WhatsApp; there is no automatic submission or backend. In index.html, the floating social panel contains the WhatsApp wa.me link used by the form. Instagram opens https://www.instagram.com/maxtt.ind.energy/. TikTok still uses a labelled platform-homepage placeholder; replace it once the official profile is confirmed.
+Local asset/anchor checks, JavaScript syntax and simulated forward/reverse scrolling, chapter navigation, mobile fallback and reduced-motion checks pass. Mobile layout changes include larger touch targets, readable form fields, a scrollable navigation menu and full-image sizing. Browser visual review has not yet been completed because earlier browser access was blocked; confirm the deployed site on phones and desktop.
